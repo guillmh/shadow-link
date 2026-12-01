@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Mail } from "lucide-react";
 import { FaYoutube, FaInstagram, FaTiktok, FaFacebook } from "react-icons/fa";
 
-const correoContacto = "contacto@shadowez.com";
+const correoContacto = "guillmhbusiness@gmail.com";
 
 const socialLinks = [
   {
